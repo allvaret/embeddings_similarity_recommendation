@@ -17,14 +17,20 @@ Images are encoded into 768-dimensional vectors using **SigLIP2**. Similarity se
 520 product images — sneakers, pants, watches, t-shirts (~130 each).  
 Sneakers are further split by model; other categories are flat.  
 
+## Embedding space
+
+PCA of the SigLIP2 embeddings (PC1 + PC2 ≈ 23% of total variance). The four categories form separated clusters, which is what the category-level Precision@5 relies on. This shows category separability, not fine-grained similarity within a category.
+<img width="80%" alt="PCA representation" src="https://github.com/user-attachments/assets/7feaefaf-d3cf-4eae-8fff-c7e786c36390" />
+
+
 ## Evaluation
 
 Online Precision@5 per click, plotted with matplotlib at end of session.
-<img width="80%"  alt="image" src="https://github.com/user-attachments/assets/8ea93c4d-c7b3-4be3-b597-bc8db26cfaed" />
+<img width="80%"  alt="Evaluation" src="https://github.com/user-attachments/assets/8ea93c4d-c7b3-4be3-b597-bc8db26cfaed" />
 
 ## Stack
 
-`transformers` · `faiss-cpu` · `gradio` · `torch` · `Pillow` · `pandas`
+`transformers` · `faiss-cpu` · `gradio` · `torch` · `Pillow` · `pandas` · `matplotlib` · `sklearn` 
 
 ## Reference
 
