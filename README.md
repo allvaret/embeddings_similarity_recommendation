@@ -19,7 +19,8 @@ Sneakers are further split by model; other categories are flat.
 
 ## Embedding space
 
-PCA of the SigLIP2 embeddings (PC1 + PC2 ≈ 23% of total variance). The four categories form separated clusters, which is what the category-level Precision@5 relies on. This shows category separability, not fine-grained similarity within a category.
+PCA of the SigLIP2 embeddings (PC1 + PC2 ≈ 23% of total variance). The four categories form separated clusters, which is what the category-level Precision@5 relies on. This shows category separability, not fine-grained similarity within a category.  
+
 <img width="80%" alt="PCA representation" src="https://github.com/user-attachments/assets/7feaefaf-d3cf-4eae-8fff-c7e786c36390" />
 
 
